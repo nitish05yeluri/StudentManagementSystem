@@ -1,0 +1,15 @@
+com\sms\StudentManagementApplication.class
+com\sms\service\CourseService.class
+com\sms\controller\StudentController.class
+com\sms\service\EnrollmentService.class
+com\sms\controller\DashboardController.class
+com\sms\repository\StudentRepository.class
+com\sms\model\Course.class
+com\sms\repository\EnrollmentRepository.class
+com\sms\controller\EnrollmentController.class
+com\sms\config\SecurityConfig.class
+com\sms\model\Student.class
+com\sms\service\StudentService.class
+com\sms\model\Enrollment.class
+com\sms\controller\CourseController.class
+com\sms\repository\CourseRepository.class
